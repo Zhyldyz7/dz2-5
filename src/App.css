@@ -1,0 +1,28 @@
+.app {
+  width: 100%;
+  padding: 28px 16px 40px;
+  display: grid;
+  gap: 16px;
+  justify-items: center;
+}
+
+.app__header {
+  width: min(980px, 100%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.app__title {
+  margin: 0;
+  font-size: 24px;
+  letter-spacing: 0.2px;
+}
+
+.app__btn {
+  border-radius: 12px;
+  padding: 10px 14px;
+}
+
+
